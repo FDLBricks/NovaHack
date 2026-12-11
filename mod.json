@@ -1,0 +1,12 @@
+{
+  "geode": "6.0.0",
+  "gd": { "win": "2.2091", "android": "2.2091", "mac": "2.2091", "ios": "2.2091" },
+  "id": "yourname.novahack",
+  "name": "NovaHack",
+  "version": "v1.0.0",
+  "developer": "yourname",
+  "description": "A customizable mod menu with safe mode.",
+  "settings": {
+    "menu-key": { "type": "keybind", "name": "Open Menu", "default": "Tab" }
+  }
+}
